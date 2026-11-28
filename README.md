@@ -13,7 +13,7 @@ Source for [Felix G's portfolio](https://felix-g.unaux.com/), intended for [ProF
    ```
 
    Type the password into standard input when prompted by the running terminal, press Enter, and copy the resulting hash into the single-quoted `admin_hash` value in `config.php`. Keep the hash and database credentials out of Git.
-4. Upload `public/index.php` and `public/style.css` into the domain's `htdocs` directory. Put `config.php` one directory above `htdocs`, where PHP can read it. Keep the SQL file and example configuration on your computer.
+4. Upload `public/index.php`, `public/style.css`, and `public/.htaccess` into the domain's `htdocs` directory. On ProFreeHost, put `config.php` beside `index.php` and retain the direct-request guard from the example. The Apache rules block direct access to the configuration file. Verify that `/config.php` returns an access error before adding credentials. Keep the SQL file and example configuration on your computer.
 5. Verify the domain has a trusted HTTPS certificate and open `https://felix-g.unaux.com/?admin`. Sign in and publish a project. Cover images are stored in MySQL, so export the database to back up published projects.
 
 ## Local preview

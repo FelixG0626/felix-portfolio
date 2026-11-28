@@ -61,6 +61,9 @@ $configured = false;
 try {
     $configPath = dirname(__DIR__) . '/config.php';
     if (!is_file($configPath)) {
+        $configPath = __DIR__ . '/config.php';
+    }
+    if (!is_file($configPath)) {
         throw new RuntimeException('Missing portfolio configuration.');
     }
     $config = require $configPath;
