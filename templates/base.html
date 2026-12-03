@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Felix Gan, full-stack software engineer in Malaysia. Explore his Laravel, Vue.js and web development projects.">
+    <meta name="theme-color" content="#f7f6fb">
+    <link rel="icon" type="image/png" sizes="64x64" href="{{ url_for('static', filename='favicon.png') }}">
+    <title>Felix Gan · Software Engineer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='portfolio.js') }}" defer></script>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+        <div class="shell nav">
+            <a class="brand" href="#top"><span class="monogram" aria-hidden="true">FG</span> Felix Gan</a>
+            <nav aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#languages">Languages</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+            </nav>
+            <a class="contact-nav" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+    <main id="main">{% block content %}{% endblock %}</main>
+    <footer class="shell footer"><span>Felix Gan · Malaysia</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

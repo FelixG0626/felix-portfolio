@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="shell hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-copy">
+        <p class="eyebrow"><span></span> Software engineer · Malaysia</p>
+        <h1 id="hero-title">Felix Gan<span>.</span></h1>
+        <p class="hero-role">Full-stack web developer</p>
+        <p class="intro">I build Laravel applications, e-commerce sites, and multilingual content systems. I enjoy solving the backend problems that make a site faster and easier to maintain.</p>
+        <div class="actions">
+            <a href="#projects" class="button primary">Explore my work <span aria-hidden="true">↘</span></a>
+            <a href="#contact" class="button">Get in touch</a>
+            <a href="#resume-preview-fallback" class="button" data-resume-trigger>Preview résumé <span aria-hidden="true">↗</span></a>
+        </div>
+    </div>
+    <div class="code-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+            <div class="window-bar"><span></span><span></span><span></span><b>felix.profile</b></div>
+            <pre><span class="code-key">const</span> felix = {
+  focus: <span class="code-value">'Full-stack web'</span>,
+  backend: <span class="code-value">'PHP / Laravel'</span>,
+  frontend: <span class="code-value">'Vue.js'</span>,
+  location: <span class="code-value">'Malaysia'</span>
+};<span class="cursor"></span></pre>
+        </div>
+    </div>
+</section>
+<div class="shell layout">
+    <aside class="contents" aria-label="On this page">
+        <p>On this page</p>
+        <nav aria-label="Section navigation">
+            <a href="#about">Overview</a><a href="#skills">Skills</a><a href="#languages">Languages</a>
+            <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        </nav>
+    </aside>
+    <div class="sections">
+        <section class="section reveal" id="about">
+            <h2>Overview</h2>
+            <p>I’m Felix Gan Qi Hong, a software engineer based in Seri Kembangan, Malaysia. I have more than two years of experience building full-stack web applications, REST APIs, and multilingual CMS platforms for international and publicly listed clients.</p>
+            <p>My recent work includes tuning database queries, improving site performance and SEO with Google Lighthouse, and upgrading legacy code while preserving existing features. I studied computer science with a focus on artificial intelligence at Asia Pacific University.</p>
+        </section>
+
+        <section class="section reveal" id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+            {% for group, items in [
+                ('Backend & data', ['PHP', 'Laravel', 'Laravel Nova', 'MySQL', 'PostgreSQL', 'Python', 'REST APIs', 'RBAC', 'SQL optimization']),
+                ('Frontend', ['JavaScript', 'Vue.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Sass', 'jQuery', 'Ajax']),
+                ('Engineering & tools', ['Git', 'GitHub', 'Postman', 'Figma', 'Google Lighthouse', 'SEO', 'Agile / Scrum', 'Code review', 'Claude AI Skills'])
+            ] %}
+            <article class="panel"><h3>{{ group }}</h3><ul class="tags">{% for item in items %}<li>{{ item }}</li>{% endfor %}</ul></article>
+            {% endfor %}
+            </div>
+        </section>
+
+        <section class="section reveal" id="languages">
+            <h2>Languages</h2>
+            <dl class="languages">
+                <div><dt>Mandarin</dt><dd>Native</dd></div>
+                <div><dt>English</dt><dd>Professional</dd></div>
+                <div><dt>Malay</dt><dd>Professional</dd></div>
+            </dl>
+        </section>
+
+        <section class="section reveal" id="experience">
+            <h2>Work experience</h2>
+            <div class="timeline">
+                <article>
+                    <p class="meta">Jul 2026 – Oct 2026</p>
+                    <h3>Software Engineer</h3>
+                    <p class="company">Efiankey Solutions Sdn Bhd <span class="location">· Alam Damai, Cheras, Kuala Lumpur</span></p>
+                    <ul>
+                        <li>Resolved backend defects and database issues for Mr Flower, an online florist.</li>
+                        <li>Implemented frontend, backend, and interface updates for GoShopping and GoTasty.</li>
+                        <li>Optimized SQL queries to reduce the number of database queries made per page.</li>
+                        <li>Used Google Lighthouse to audit performance and SEO and guide site improvements.</li>
+                        <li>Upgraded legacy code while preserving existing functionality. Used Claude AI Skills for code generation and review, and Git to track changes.</li>
+                    </ul>
+                </article>
+                <article>
+                    <p class="meta">Jan 2024 – May 2026</p>
+                    <h3>Junior Programmer · Full-Stack Web Development</h3>
+                    <p class="company">VVinners Technology Sdn Bhd <span class="location">· Seri Kembangan, Selangor</span></p>
+                    <ul>
+                        <li>Helped launch Swire Properties’ 2024 Sustainability Report and Wharf REIC websites using Laravel, Vue.js, Tailwind CSS, and REST APIs.</li>
+                        <li>Delivered Bioalpha Holdings’ corporate website and CMS for English, Chinese, and Indonesian content. Built workflows for creating, editing, and removing news, galleries, FAQs, and translations.</li>
+                        <li>Integrated DHL Shipping, LHDN MyInvois e-invoicing, and sports-data APIs with Laravel backends.</li>
+                        <li>Built a Laravel Nova admin system backed by MySQL with role-based access control.</li>
+                        <li>Turned Figma designs into reusable Sass components and collaborated through GitHub pull requests and Agile sprints.</li>
+                    </ul>
+                </article>
+                <article>
+                    <p class="meta">Aug 2022 – Nov 2022</p>
+                    <h3>Web Developer Intern</h3>
+                    <p class="company">VVinners Technology Sdn Bhd <span class="location">· Sri Petaling, Kuala Lumpur</span></p>
+                    <ul>
+                        <li>Developed storefront, catalogue, and checkout features for Lin Ho’s e-commerce site using Laravel, PHP, MySQL, and JavaScript.</li>
+                        <li>Created user guides and video walkthroughs to help staff get started and reduce repeat support requests.</li>
+                    </ul>
+                </article>
+                <article>
+                    <p class="meta">Apr 2021 – Jun 2021</p>
+                    <h3>IT Executive Intern</h3>
+                    <p class="company">SOS Smart Operating System Sdn Bhd <span class="location">· Seri Kembangan, Selangor</span></p>
+                    <ul>
+                        <li>Developed student, payment, and staff management modules using JavaScript, jQuery, Ajax, and Python.</li>
+                        <li>The modules passed user acceptance testing.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reveal" id="projects">
+            <h2>Projects I worked on</h2>
+            <div class="projects">
+            {% for title, description, stack in [
+                ('Swire Properties · 2024 Sustainability Report', 'Helped launch the sustainability report website at VVinners.', ['Laravel', 'Vue.js', 'Tailwind CSS', 'REST APIs']),
+                ('Wharf REIC websites', 'Helped deliver and launch public-facing sites at VVinners.', ['Laravel', 'Vue.js', 'Tailwind CSS', 'REST APIs']),
+                ('Bioalpha Holdings', 'Delivered a corporate site and CMS for English, Chinese, and Indonesian content. Built editing workflows for news, galleries, FAQs, and translations.', ['Multilingual CMS', 'Translations']),
+                ('Mr Flower', 'Resolved backend defects and database issues for an online florist at Efiankey Solutions.', ['Backend maintenance', 'Database troubleshooting']),
+                ('GoShopping & GoTasty', 'Implemented frontend, backend, and user interface changes for both sites at Efiankey Solutions.', ['Frontend', 'Backend', 'UI']),
+                ('Lin Ho e-commerce', 'Developed storefront, catalogue, and checkout features and created onboarding guides.', ['Laravel', 'PHP', 'MySQL', 'JavaScript'])
+            ] %}
+            <article class="panel project"><h3>{{ title }}</h3><p>{{ description }}</p><ul class="tags">{% for item in stack %}<li>{{ item }}</li>{% endfor %}</ul></article>
+            {% endfor %}
+            </div>
+        </section>
+
+        <section class="section reveal contact" id="contact">
+            <h2>Get in touch</h2>
+            <p>For roles, collaborations, or questions about my work, please send a message before calling.</p>
+            <div class="actions">
+                <a class="button primary" href="https://wa.me/60127001523">Message on WhatsApp <span aria-hidden="true">↗</span></a>
+                <a class="button" href="mailto:felixgan0626@gmail.com">Email Felix <span aria-hidden="true">↗</span></a>
+                <a class="button" href="https://www.linkedin.com/in/felixgan/">LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="contact-details"><a href="mailto:felixgan0626@gmail.com">felixgan0626@gmail.com</a> · <a href="https://wa.me/60127001523">+60 12-700 1523</a></p>
+        </section>
+    </div>
+</div>
+<dialog class="resume-dialog" id="resume-preview" aria-labelledby="resume-title">
+    <div class="resume-header"><h2 id="resume-title">Résumé preview</h2></div>
+    <div class="resume-page" tabindex="0" aria-label="Scrollable résumé preview">
+        <img src="{{ url_for('static', filename='resume/preview.png') }}" width="1192" height="1684"
+             alt="Felix Gan’s one-page résumé. The portfolio above provides a text summary."
+             loading="lazy">
+    </div>
+    <div class="resume-actions">
+        <button type="button" class="button" data-resume-close autofocus>Cancel</button>
+        <a class="button primary" href="{{ url_for('static', filename='resume/Felix_Gan_Resume.pdf') }}" download>Download PDF ↓</a>
+    </div>
+</dialog>
+<noscript>
+    <section class="shell resume-fallback" id="resume-preview-fallback">
+        <h2>Résumé preview</h2>
+        <img src="{{ url_for('static', filename='resume/preview.png') }}" width="1192" height="1684"
+             alt="Felix Gan’s one-page résumé." loading="lazy">
+        <a class="button primary" href="{{ url_for('static', filename='resume/Felix_Gan_Resume.pdf') }}" download>Download PDF ↓</a>
+    </section>
+</noscript>
+{% endblock %}
