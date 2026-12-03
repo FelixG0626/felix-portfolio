@@ -1,0 +1,29 @@
+name: Deploy to ProFreeHost
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profreehost-production
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Publish static portfolio
+        env:
+          PROFREEHOST_FTP_USERNAME: ${{ secrets.PROFREEHOST_FTP_USERNAME }}
+          PROFREEHOST_FTP_PASSWORD: ${{ secrets.PROFREEHOST_FTP_PASSWORD }}
+        run: python scripts/deploy.py

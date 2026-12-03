@@ -23,3 +23,12 @@ directory under `htdocs`, and update the rendered asset URLs to point there.
 Upload the rendered HTML as `htdocs/index.php` so the existing document-root
 entry serves the export. The exported page contains HTML only and has no
 database or application backend.
+
+### Automatic deployment
+
+The GitHub Actions workflow deploys when a commit is pushed or merged into
+`main`. In the GitHub repository, open **Settings → Secrets and variables →
+Actions** and add `PROFREEHOST_FTP_USERNAME` and `PROFREEHOST_FTP_PASSWORD`
+using the FTP credentials in the ProFreeHost control panel. The workflow builds
+the static page, uploads assets using verified FTPS, checks the résumé PDF and
+staged page, then moves the staged page into place.
